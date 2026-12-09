@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siyabonga Z. Mjali | Data Scientist</title>
+<meta name="description" content="Siyabonga Mjali, data scientist in Johannesburg. Machine learning, pricing analytics and research on small language models.">
+<style>
+  :root {
+    --text: #1f2328;
+    --muted: #59636e;
+    --rule: #d1d9e0;
+    --accent: #1f4e79;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+  header h1 { font-size: 2rem; margin: 0 0 4px; font-weight: normal; letter-spacing: 0.01em; }
+  header .role { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--muted); font-size: 1rem; margin: 0 0 12px; }
+  .links { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 0.92rem; }
+  .links a { margin-right: 18px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h2 {
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--muted); border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin: 48px 0 20px;
+  }
+  .item { margin-bottom: 28px; }
+  .item h3 { font-size: 1.1rem; margin: 0; font-weight: bold; }
+  .meta { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 0.88rem; color: var(--muted); margin: 2px 0 8px; }
+  .item p { margin: 0 0 8px; }
+  ul { margin: 6px 0 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  .tags { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 0.82rem; color: var(--muted); margin-top: 6px; }
+  .note { font-size: 0.92rem; color: var(--muted); font-style: italic; margin: -8px 0 20px; }
+  footer { margin-top: 56px; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 0.82rem; color: var(--muted); }
+  @media print { main { padding: 0; } a { color: var(--text); } }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Siyabonga Z. Mjali</h1>
+  <p class="role">Data Scientist &middot; Johannesburg, South Africa</p>
+  <div class="links">
+    <a href="mailto:siyabongamjali@gmail.com">siyabongamjali@gmail.com</a>
+    <a href="https://www.linkedin.com/in/siyabonga-z-mjali">LinkedIn</a>
+    <a href="https://github.com/Zimozoxolo">GitHub</a>
+  </div>
+</header>
+
+<section>
+  <h2>About</h2>
+  <p>I am a data scientist in banking with an MSc in Mathematical Statistics from the University of Pretoria, where I am also completing a PhD on small, task-specific language models (expected December 2028). My work covers pricing analytics, machine learning for customer and complaint data, and the data pipelines underneath them. In research, I care most about careful evaluation: reproducing published results and testing them against simple baselines.</p>
+</section>
+
+<section>
+  <h2>Research projects</h2>
+
+  <div class="item">
+    <h3><a href="https://github.com/Zimozoxolo/llm-nas-repro">Reproducing LLM-NAS: LLM-driven hardware-aware architecture search</a></h3>
+    <p class="meta">PhD research &middot; 2026 &middot; Python</p>
+    <p>An independent reimplementation of LLM-NAS (Zhu, Zhang &amp; Huang, 2025), a method that uses a large language model to search for neural networks that run efficiently on specific hardware. No reference code had been released, so the method was rebuilt from the paper's text and prompts.</p>
+    <ul>
+      <li>Validates the benchmark data and the paper's reported architectures before any search is run.</li>
+      <li>Compares five LLMs (including GPT-4.1 and Claude) against five non-LLM baselines such as NSGA-II and regularised evolution, with ten seeds each across six devices.</li>
+      <li>Includes a pre-registered follow-up experiment on the LLMs' search behaviour.</li>
+      <li>Every LLM call is logged so any run can be replayed exactly without an API key; runs resume after interruption and are tested end to end.</li>
+    </ul>
+    <p class="tags">HW-NAS-Bench &middot; evolutionary search &middot; reproducibility &middot; OpenAI, Anthropic and local Ollama models</p>
+  </div>
+
+  <div class="item">
+    <h3><a href="https://github.com/Zimozoxolo/llm-nas-repro/blob/main/BLEND.md">Searching for hardware-efficient small language models</a></h3>
+    <p class="meta">PhD research &middot; 2026 &middot; extension of the project above</p>
+    <p>Applies the same search engine to small decoder-only language models. Candidates are scored with a training-free quality proxy, and on-device cost is modelled as prefill time, decode time and memory for devices such as a Jetson Orin NX and a Snapdragon phone CPU.</p>
+    <p class="tags">small language models &middot; transformer design &middot; roofline cost models</p>
+  </div>
+
+  <div class="item">
+    <h3>Topic models for relevance detection in media monitoring</h3>
+    <p class="meta">MSc dissertation, University of Pretoria &middot; 2017&ndash;2020 &middot; Python</p>
+    <p>Used topic models (LDA and labelled LDA) and word embeddings to decide, without labelled data, whether news text is relevant to a given brand. Developed with a media-monitoring company and applied to brand monitoring for FMCG clients.</p>
+    <p class="tags">NLP &middot; unsupervised learning &middot; gensim</p>
+  </div>
+</section>
+
+<section>
+  <h2>Other projects</h2>
+
+  <div class="item">
+    <h3><a href="https://github.com/Zimozoxolo/ussd-AfricaIsTalking-application">Location-aware USSD waste-management service</a></h3>
+    <p class="meta">Winner, Ocean Innovation Africa Hackathon &middot; 2021 &middot; Python, Flask</p>
+    <p>A USSD application that changes its menu based on the user's location, built for a waste-management business in Nigeria and designed to work on basic phones without data.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Selected work in industry</h2>
+  <p class="note">Code from these projects belongs to my employers and is not public.</p>
+
+  <div class="item">
+    <h3>Product recommendations for overdraft migrations</h3>
+    <p class="meta">Absa Bank, Pricing &middot; 2025&ndash;present</p>
+    <p>A customer-level tool that recommends the best-fit product for each overdraft customer from their transactions and fees, replacing a single migration rule. Used across several product migrations.</p>
+  </div>
+
+  <div class="item">
+    <h3>Customer feedback categorisation</h3>
+    <p class="meta">FNB, Commercial Banking &middot; 2022&ndash;2025</p>
+    <p>A Python text-categorisation and sentiment tool that replaced manual sorting of customer feedback.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="item">
+    <h3>Specialist: MI/BI Advanced Data Analytics &amp; Insights</h3>
+    <p class="meta">Absa Bank &middot; May 2025&ndash;present</p>
+  </div>
+  <div class="item">
+    <h3>Business Intelligence Analyst, Commercial Banking</h3>
+    <p class="meta">FNB South Africa &middot; 2022&ndash;2025</p>
+  </div>
+  <div class="item">
+    <h3>Data &amp; Analytics Senior Associate</h3>
+    <p class="meta">PwC South Africa &middot; 2019&ndash;2022</p>
+  </div>
+  <div class="item">
+    <h3>Data Scientist Intern</h3>
+    <p class="meta">Ornico &middot; 2017&ndash;2019</p>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="item">
+    <h3>PhD in Information Technology (in progress)</h3>
+    <p class="meta">University of Pretoria &middot; 2024&ndash;expected December 2028</p>
+  </div>
+  <div class="item">
+    <h3>MSc in Mathematical Statistics</h3>
+    <p class="meta">University of Pretoria &middot; 2017&ndash;2020</p>
+  </div>
+  <div class="item">
+    <h3>BSc (Hons) in Mathematical Statistics and Probability; BSc in Mathematical Statistics</h3>
+    <p class="meta">University of Pretoria &middot; 2012&ndash;2016</p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <p>Python (pandas, scikit-learn, XGBoost, gensim, pytest) &middot; SQL / T-SQL &middot; SAS &middot; Power BI &middot; SSAS &middot; AWS &middot; Azure &middot; Git</p>
+</section>
+
+<footer>Last updated December 2026.</footer>
+
+</main>
+</body>
+</html>
